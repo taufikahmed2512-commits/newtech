@@ -1,0 +1,16 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" fill="white"></rect>
+
+  <!-- Outer Square -->
+  <rect x="150" y="50" width="200" height="200" fill="none" stroke="#C9A24D" stroke-width="4"></rect>
+
+  <!-- Monogram -->
+  <text x="250" y="185" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="110" font-weight="700" fill="#000000" letter-spacing="4">
+    TA
+  </text>
+
+  <!-- Name -->
+  <text x="250" y="270" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" fill="#000000" letter-spacing="3">
+    TAUFIK AHMED
+  </text>
+</svg>
